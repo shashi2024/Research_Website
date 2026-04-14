@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sahana - A Smart Sinhala App for Depression Monitoring and Mental Health Support using AI.">
+    <title>Sahana - Mental Health Support using AI</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-leaf"></i> Sahana
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#domain" class="nav-link"><i class="fa-solid fa-layer-group"></i> Domain</a></li>
+                <li><a href="#milestones" class="nav-link"><i class="fa-solid fa-flag-checkered"></i> Milestones</a></li>
+                <li><a href="#documents" class="nav-link"><i class="fa-solid fa-folder-open"></i> Documents</a></li>
+                <li><a href="#presentations" class="nav-link"><i class="fa-solid fa-person-chalkboard"></i> Presentations</a></li>
+                <li><a href="#about" class="nav-link"><i class="fa-solid fa-users"></i> About Us</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header / Home Hero Section -->
+    <section id="home" class="hero-section section-padding py-20">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="project-title">A Smart Sinhala App for Depression Monitoring and Mental Health Support Using AI</h1>
+                <p class="abstract-text">Sahana provides a proactive, accessible, and culturally sensitive approach to mental well-being for Sinhala speakers. Leveraging advanced AI, it offers continuous depression monitoring through vocal patterns, keystroke dynamics, and conversational engagement, bridging the gap between clinical support and everyday life.</p>
+                <div class="hero-buttons">
+                    <a href="#domain" class="btn btn-primary">Learn More</a>
+                    <a href="#documents" class="btn btn-secondary">Read Documents</a>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <img src="images/hero-graphic.png" alt="Sahana Hero Graphic" id="hero-img" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Domain Section -->
+    <section id="domain" class="domain-section section-padding">
+        <div class="container">
+            <h2 class="section-title">Domain</h2>
+            <div class="accordion-container">
+                
+                <div class="accordion-item">
+                    <button class="accordion-header">Literature Survey <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Our comprehensive review analyzes existing mental health applications and AI-driven monitoring tools. We evaluated systems that employ sentiment analysis in NLP, recognizing that while functional, they often lack support for regional languages such as Sinhala. Through extensive surveys, we mapped out current methodologies in psychological assessment.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">Research Gap <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Most AI mental health tools are designed exclusively for English speakers. Furthermore, they primarily rely on self-reported questionnaires, which are subjective. There is a distinct gap in passive, continuous monitoring solutions (like vocal analysis and keystroke patterns) specifically catered to the Sinhala-speaking demographic.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">Problem Statement <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Mental health problems like depression are escalating in Sri Lanka due to various socioeconomic factors. The scarcity of mental health professionals, combined with cultural stigma, prevents many from seeking help. Furthermore, existing digital solutions lack Sinhala language support and do not offer holistic, culturally-aware, passive monitoring and intervention.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">Objectives & Methodology <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p><strong>Primary Objective:</strong> To develop an integrated system offering continuous, non-intrusive mental health monitoring.<br>
+                        <strong>Methodology:</strong> We utilize distinct, independent AI models handling tasks such as speech emotion recognition from Sinhala audio, keystroke dynamics mapping, and NLP-based conversational support. Data is synthesized to offer a comprehensive risk profile, directly integrated into a user-friendly Flutter application supported by a FastAPI backend.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">Technologies <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <ul class="tech-list">
+                            <li><strong>Frontend:</strong> Flutter (Mobile), React.js (Admin Panel)</li>
+                            <li><strong>Backend:</strong> FastAPI, Node.js</li>
+                            <li><strong>AI/ML:</strong> Python, TensorFlow, PyTorch, Librosa</li>
+                            <li><strong>Database:</strong> MongoDB, Firebase</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Milestones Section -->
+    <section id="milestones" class="milestones-section section-padding bg-alt">
+        <div class="container">
+            <h2 class="section-title">Milestones</h2>
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">Project Proposal</div>
+                        <div class="timeline-body">
+                            <p>Initial submission of the project concept, clearly defining the problem statement, objectives, and proposed methodology to the evaluation panel.</p>
+                            <span class="status completed"><i class="fa-solid fa-check-circle"></i> Completed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">Progress Presentation I</div>
+                        <div class="timeline-body">
+                            <p>Demonstration of initial progress, focusing on theoretical foundations, architectural design, and the completion of 50% of the individual research components.</p>
+                            <span class="status completed"><i class="fa-solid fa-check-circle"></i> Completed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">Progress Presentation II</div>
+                        <div class="timeline-body">
+                            <p>Showcasing the functional integration of mobile frontend, API backend, and basic AI model deployment. Displaying 90% implementation completion.</p>
+                            <span class="status in-progress"><i class="fa-solid fa-spinner"></i> In Progress</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">Final Viva & Submission</div>
+                        <div class="timeline-body">
+                            <p>Final project defense, comprehensive demonstration of Sahana platform, and submission of the research thesis and final product artifacts.</p>
+                            <span class="status pending"><i class="fa-regular fa-clock"></i> Upcoming</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Documents Section -->
+    <section id="documents" class="documents-section section-padding">
+        <div class="container">
+            <h2 class="section-title">Documents</h2>
+            <div class="document-list">
+                <a href="#" class="doc-card">
+                    <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="doc-info">
+                        <h3>Project Proposal</h3>
+                        <p>Our approved initial proposal outlining Sahana's core concepts.</p>
+                    </div>
+                    <div class="doc-download"><i class="fa-solid fa-download"></i></div>
+                </a>
+                
+                <a href="#" class="doc-card">
+                    <div class="doc-icon"><i class="fa-solid fa-file-word"></i></div>
+                    <div class="doc-info">
+                        <h3>Software Requirement Specification (SRS)</h3>
+                        <p>Detailed technical requirements and architectural planning.</p>
+                    </div>
+                    <div class="doc-download"><i class="fa-solid fa-download"></i></div>
+                </a>
+
+                <a href="#" class="doc-card">
+                    <div class="doc-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="doc-info">
+                        <h3>Final Status Document</h3>
+                        <p>The comprehensive thesis detailing implementation and results.</p>
+                    </div>
+                    <div class="doc-download"><i class="fa-solid fa-download"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Presentations Section -->
+    <section id="presentations" class="presentations-section section-padding bg-alt">
+        <div class="container">
+            <h2 class="section-title">Presentations</h2>
+            <div class="presentation-grid">
+                
+                <div class="presentation-card">
+                    <div class="pres-preview">
+                        <i class="fa-solid fa-person-chalkboard"></i>
+                    </div>
+                    <div class="pres-content">
+                        <h3>Proposal Presentation</h3>
+                        <p>Slides used for the initial project defense.</p>
+                        <a href="#" class="btn btn-sm btn-primary">View Slides</a>
+                    </div>
+                </div>
+
+                <div class="presentation-card">
+                    <div class="pres-preview">
+                        <i class="fa-solid fa-person-chalkboard"></i>
+                    </div>
+                    <div class="pres-content">
+                        <h3>Progress Presentation I</h3>
+                        <p>Review of intermediate prototype and survey results.</p>
+                        <a href="#" class="btn btn-sm btn-primary">View Slides</a>
+                    </div>
+                </div>
+
+                <div class="presentation-card">
+                    <div class="pres-preview">
+                        <i class="fa-solid fa-person-chalkboard"></i>
+                    </div>
+                    <div class="pres-content">
+                        <h3>Final Viva Presentation</h3>
+                        <p>Complete project overview and live demo outline.</p>
+                        <a href="#" class="btn btn-sm btn-primary">View Slides</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <p class="about-subtitle">Meet the team behind Sahana</p>
+            <div class="team-grid">
+                
+                <!-- Supervisor -->
+                <div class="team-member supervisor">
+                    <div class="member-img">
+                        <img src="images/supervisor.png" alt="Supervisor" />
+                    </div>
+                    <div class="member-details">
+                        <h3>Dr. Supervisor Name</h3>
+                        <p class="role">Supervisor</p>
+                        <p class="university">SLIIT</p>
+                    </div>
+                </div>
+                
+                <!-- Co-supervisor -->
+                <div class="team-member supervisor">
+                    <div class="member-img">
+                        <img src="images/co-supervisor.png" alt="Co-Supervisor" />
+                    </div>
+                    <div class="member-details">
+                        <h3>Mr. Co-Supervisor Name</h3>
+                        <p class="role">Co-Supervisor</p>
+                        <p class="university">SLIIT</p>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="images/member.png" alt="Team Member 1" />
+                    </div>
+                    <div class="member-details">
+                        <h3>Member 1</h3>
+                        <p class="role">Group Leader</p>
+                        <p class="specialization">Mobile Development & ML</p>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="images/member.png" alt="Team Member 2" />
+                    </div>
+                    <div class="member-details">
+                        <h3>Member 2</h3>
+                        <p class="role">Group Member</p>
+                        <p class="specialization">Voice Analysis & Backend</p>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="images/member.png" alt="Team Member 3" />
+                    </div>
+                    <div class="member-details">
+                        <h3>Member 3</h3>
+                        <p class="role">Group Member</p>
+                        <p class="specialization">Keystroke Dynamics</p>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="images/member.png" alt="Team Member 4" />
+                    </div>
+                    <div class="member-details">
+                        <h3>Member 4</h3>
+                        <p class="role">Group Member</p>
+                        <p class="specialization">Social Media NLP Analysis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-section section-padding bg-alt">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Have questions about the Sahana project? We'd love to hear from you. Reach out using the form or the details below.</p>
+                    
+                    <div class="info-block">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>SLIIT, Malabe Campus, New Kandy Rd, Malabe</span>
+                    </div>
+                    <div class="info-block">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>contact@sahanaproject.lk</span>
+                    </div>
+                    <div class="info-block">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+94 11 234 5678</span>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your Full Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-leaf"></i> Sahana Project
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#documents">Documents</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-solid fa-globe"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sahana Project - Research Group. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
