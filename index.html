@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Sahana - A Smart Sinhala App for Depression Monitoring and Mental Health Support using AI.">
+  <title>Sahana | Mental Health AI Research</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Header / Navigation -->
+  <header class="premium-navbar" id="navbar">
+    <div class="nav-glass-container">
+      <a href="#home" class="logo">
+        <img src="images/logo.png" alt="Sahana Logo" style="height: 35px; width: auto; border-radius: 6px;">
+        <span class="logo-text">Sahana</span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#domain" class="nav-link">Domain</a></li>
+        <li><a href="#modules" class="nav-link">Modules</a></li>
+        <li><a href="#milestones" class="nav-link">Milestones</a></li>
+        <li><a href="#documents" class="nav-link">Documents</a></li>
+        <li><a href="#slides" class="nav-link">Slides</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link ">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-dots-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <div class="hero-top-tag">
+          <span class="line"></span> SLIIT &middot; BSC (HONS) IT &middot; RP-25J-261
+        </div>
+        <h1 class="hero-main-title">Smart Sinhala App for<br>
+          <span class="highlight--italic" style="color:var(--primary-green);">Depression Monitoring</span>
+        </h1>
+        <p class="hero-desc">A multimodal AI ecosystem passively monitoring vocal biomarkers,
+          keystroke dynamics, physiological sensors, and social media patterns &mdash; delivering
+          proactive mental health support in Sinhala, Tamil, and English for Sri Lanka.</p>
+
+        <div class="hero-tech-badges">
+          <span class="tech-badge"
+            style="color:#10b981;background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.25);">PHQ-9
+            Chatbot</span>
+          <span class="tech-badge"
+            style="color:#8b5cf6;background:rgba(139,92,246,.1);border:1px solid rgba(139,92,246,.25);">Vocal SER
+            &middot; SVM</span>
+          <span class="tech-badge"
+            style="color:#f59e0b;background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.25);">Keystroke
+            &middot; GBC</span>
+          <span class="tech-badge"
+            style="color:#6366f1;background:rgba(99,102,241,.1);border:1px solid rgba(99,102,241,.25);">Biofeedback
+            Sensors</span>
+          <span class="tech-badge"
+            style="color:#2e6ff2;background:rgba(46,111,242,.1);border:1px solid rgba(46,111,242,.25);">Flutter &middot;
+            FastAPI</span>
+          <span class="tech-badge"
+            style="color:var(--primary-green);background:rgba(24,88,70,.08);border:1px solid rgba(24,88,70,.2);">Sinhala
+            &middot; Tamil &middot; English</span>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <h4>4</h4>
+            <p>AI detection modalities</p>
+          </div>
+          <div class="metric-item">
+            <h4>6</h4>
+            <p>System components</p>
+          </div>
+          <div class="metric-item">
+            <h4>24/7</h4>
+            <p>Passive monitoring</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SVG Visual — inspired by Gem Cutting site's inline SVG technique -->
+      <div class="hero-svg-wrap">
+        <svg viewBox="0 0 460 520" xmlns="http://www.w3.org/2000/svg" class="hero-main-svg">
+          <!-- Soft ambient circles like GemCut -->
+          <circle cx="230" cy="270" r="200" fill="#eaf4ef" opacity="0.55" />
+          <circle cx="230" cy="270" r="148" fill="#d8ece5" opacity="0.3" />
+
+          <!-- PHONE BODY -->
+          <rect class="svg-phone" x="130" y="75" width="160" height="300" rx="22" fill="white" stroke="#c5ddd6"
+            stroke-width="1.5" />
+          <rect x="175" y="83" width="70" height="14" rx="7" fill="#e8f0ee" />
+          <rect x="138" y="103" width="144" height="263" rx="7" fill="#f4faf7" />
+
+          <!-- App bar -->
+          <rect x="138" y="103" width="144" height="34" rx="7" fill="#185846" />
+          <rect x="138" y="119" width="144" height="18" fill="#185846" />
+          <circle cx="155" cy="120" r="7" fill="rgba(255,255,255,0.15)" />
+          <text x="215" y="125" text-anchor="middle" font-family="Outfit,sans-serif" font-size="9" font-weight="700"
+            fill="white">Sahana &#xB7; &#x66F4;&#x0DC4;&#x0DB1;</text>
+          <circle cx="270" cy="120" r="7" fill="rgba(255,255,255,0.2)" />
+
+          <!-- Bot chat bubble (Sinhala) -->
+          <rect x="145" y="145" width="120" height="36" rx="10" fill="#185846" />
+          <text x="155" y="159" font-family="Outfit,sans-serif" font-size="7.5"
+            fill="white">&#x0D9A;&#x0DDC;&#x0DC4;&#x0DDC;&#x0DB8;&#x0DAF; &#x0D94;&#x0DBA;&#x0DCF;&#x0DA7;
+            &#x0DAF;&#x0DD0;&#x0DB1;&#x0DD9;&#x0DB1;&#x0DCA;&#x0DB1;&#x0DBC;?</text>
+          <text x="155" y="173" font-family="Outfit,sans-serif" font-size="7" fill="rgba(255,255,255,.72)">(How are you
+            feeling?)</text>
+
+          <!-- User reply -->
+          <rect x="167" y="189" width="99" height="20" rx="10" fill="#e8f5f0" stroke="#c5ddd6" stroke-width=".8" />
+          <text x="177" y="203" font-family="Outfit,sans-serif" font-size="7.5"
+            fill="#185846">&#x0DC4;&#x0DDC;&#x0D82;&#x0DAF;&#x0DBA;&#x0DD2;,
+            &#x0DC3;&#x0DCA;&#x0DAD;&#x0DD6;&#x0DAD;&#x0DD2;&#x0DBA;&#x0DD2;...</text>
+
+          <!-- Typing dots -->
+          <rect x="145" y="216" width="42" height="16" rx="8" fill="#f0f4f2" />
+          <circle class="td" cx="156" cy="224" r="2.8" fill="#247a62" />
+          <circle class="td" cx="166" cy="224" r="2.8" fill="#247a62" style="animation-delay:.22s" />
+          <circle class="td" cx="176" cy="224" r="2.8" fill="#247a62" style="animation-delay:.44s" />
+
+          <!-- Voice analysis card -->
+          <rect x="145" y="240" width="132" height="38" rx="9" fill="white" stroke="#e0ede9" stroke-width=".8" />
+          <text x="153" y="252" font-family="Outfit,monospace" font-size="6" fill="#94a3a8" letter-spacing=".8">VOICE
+            ANALYSIS</text>
+          <rect class="wb" x="153" y="261" width="4" height="10" rx="2" fill="#d4a373" />
+          <rect class="wb" x="160" y="256" width="4" height="15" rx="2" fill="#185846" style="animation-delay:.15s" />
+          <rect class="wb" x="167" y="252" width="4" height="19" rx="2" fill="#247a62" style="animation-delay:.3s" />
+          <rect class="wb" x="174" y="255" width="4" height="16" rx="2" fill="#d4a373" style="animation-delay:.45s" />
+          <rect class="wb" x="181" y="259" width="4" height="12" rx="2" fill="#185846" style="animation-delay:.6s" />
+          <rect class="wb" x="188" y="253" width="4" height="18" rx="2" fill="#247a62" style="animation-delay:.75s" />
+          <rect class="wb" x="195" y="257" width="4" height="14" rx="2" fill="#d4a373" style="animation-delay:.9s" />
+          <rect class="wb" x="202" y="251" width="4" height="20" rx="2" fill="#185846" style="animation-delay:1.05s" />
+          <rect class="wb" x="209" y="256" width="4" height="15" rx="2" fill="#247a62" style="animation-delay:1.2s" />
+          <rect class="wb" x="216" y="260" width="4" height="11" rx="2" fill="#d4a373" style="animation-delay:1.35s" />
+          <rect class="wb" x="223" y="254" width="4" height="17" rx="2" fill="#185846" style="animation-delay:1.5s" />
+          <rect class="wb" x="230" y="258" width="4" height="13" rx="2" fill="#247a62" style="animation-delay:1.65s" />
+          <rect class="wb" x="237" y="261" width="4" height="10" rx="2" fill="#d4a373" style="animation-delay:1.8s" />
+          <rect class="wb" x="244" y="255" width="4" height="16" rx="2" fill="#185846" style="animation-delay:1.95s" />
+          <rect class="wb" x="251" y="252" width="4" height="19" rx="2" fill="#247a62" style="animation-delay:2.1s" />
+          <rect class="wb" x="258" y="257" width="4" height="14" rx="2" fill="#d4a373" style="animation-delay:2.25s" />
+          <rect class="wb" x="265" y="260" width="4" height="11" rx="2" fill="#185846" style="animation-delay:2.4s" />
+
+          <!-- PHQ-9 risk card -->
+          <rect x="145" y="285" width="132" height="40" rx="9" fill="#185846" />
+          <text x="153" y="298" font-family="Outfit,sans-serif" font-size="6.5" font-weight="600"
+            fill="rgba(255,255,255,.6)" letter-spacing=".4">PHQ-9 RISK SCORE</text>
+          <rect x="153" y="304" width="108" height="5" rx="2.5" fill="rgba(255,255,255,.15)" />
+          <rect class="riskbar" x="153" y="304" width="40" height="5" rx="2.5" fill="#d4a373" />
+          <text x="153" y="319" font-family="Outfit,sans-serif" font-size="7" fill="rgba(255,255,255,.85)">Mild
+            Depression &#xB7; Score 8/27</text>
+
+          <!-- Keystroke row -->
+          <rect x="145" y="332" width="132" height="26" rx="8" fill="#f4faf7" stroke="#e0ede9" stroke-width=".8" />
+          <text x="153" y="343" font-family="Outfit,monospace" font-size="6" fill="#94a3a8"
+            letter-spacing=".8">KEYSTROKE RHYTHM</text>
+          <rect class="kb" x="153" y="348" width="5" height="5" rx="1" fill="#d4a373" />
+          <rect class="kb" x="160" y="348" width="9" height="5" rx="1" fill="#247a62" style="animation-delay:.12s" />
+          <rect class="kb" x="171" y="348" width="4" height="5" rx="1" fill="#185846" style="animation-delay:.24s" />
+          <rect class="kb" x="177" y="348" width="13" height="5" rx="1" fill="#d4a373" style="animation-delay:.36s" />
+          <rect class="kb" x="192" y="348" width="6" height="5" rx="1" fill="#247a62" style="animation-delay:.48s" />
+          <rect class="kb" x="200" y="348" width="3" height="5" rx="1" fill="#185846" style="animation-delay:.6s" />
+          <rect class="kb" x="205" y="348" width="11" height="5" rx="1" fill="#d4a373" style="animation-delay:.72s" />
+          <rect class="kb" x="218" y="348" width="7" height="5" rx="1" fill="#247a62" style="animation-delay:.84s" />
+          <rect class="kb" x="227" y="348" width="5" height="5" rx="1" fill="#185846" style="animation-delay:.96s" />
+          <rect class="kb" x="234" y="348" width="9" height="5" rx="1" fill="#d4a373" style="animation-delay:1.08s" />
+          <rect class="kb" x="245" y="348" width="5" height="5" rx="1" fill="#247a62" style="animation-delay:1.2s" />
+          <rect class="kb" x="252" y="348" width="10" height="5" rx="1" fill="#185846" style="animation-delay:1.32s" />
+          <rect class="kb" x="264" y="348" width="6" height="5" rx="1" fill="#d4a373" style="animation-delay:1.44s" />
+
+          <!-- Home bar -->
+          <rect x="195" y="362" width="50" height="4" rx="2" fill="#c8ddd7" />
+
+          <!-- Floating chips — like GemCut floating gem labels -->
+          <g class="fchip fc1">
+            <rect x="8" y="133" width="102" height="32" rx="16" fill="white" stroke="#e0ede9" stroke-width="1"
+              style="filter:drop-shadow(0 3px 10px rgba(24,88,70,.1))" />
+            <circle cx="28" cy="149" r="9" fill="rgba(217,70,239,.1)" />
+            <text x="26" y="153" text-anchor="middle" font-size="11">&#x1F399;</text>
+            <text x="42" y="145" font-family="Outfit,sans-serif" font-size="7.5" font-weight="600" fill="#185846">Voice
+              SER</text>
+            <text x="42" y="156" font-family="Outfit,sans-serif" font-size="6.5" fill="#94a3b8">PyTorch &#xB7;
+              SVM</text>
+          </g>
+          <g class="fchip fc2">
+            <rect x="350" y="108" width="102" height="32" rx="16" fill="white" stroke="#e0ede9" stroke-width="1"
+              style="filter:drop-shadow(0 3px 10px rgba(24,88,70,.1))" />
+            <circle cx="370" cy="124" r="9" fill="rgba(99,102,241,.1)" />
+            <text x="368" y="128" text-anchor="middle" font-size="11">&#x1F9E0;</text>
+            <text x="384" y="120" font-family="Outfit,sans-serif" font-size="7.5" font-weight="600"
+              fill="#185846">Sinhala NLP</text>
+            <text x="384" y="131" font-family="Outfit,sans-serif" font-size="6.5" fill="#94a3b8">PHQ-9 &#xB7;
+              Intent</text>
+          </g>
+          <g class="fchip fc3">
+            <rect x="4" y="316" width="110" height="32" rx="16" fill="white" stroke="#e0ede9" stroke-width="1"
+              style="filter:drop-shadow(0 3px 10px rgba(24,88,70,.1))" />
+            <circle cx="24" cy="332" r="9" fill="rgba(245,158,11,.1)" />
+            <text x="22" y="336" text-anchor="middle" font-size="11">&#x2328;</text>
+            <text x="38" y="328" font-family="Outfit,sans-serif" font-size="7.5" font-weight="600"
+              fill="#185846">Keystroke</text>
+            <text x="38" y="339" font-family="Outfit,sans-serif" font-size="6.5" fill="#94a3b8">GBC &#xB7;
+              Dynamics</text>
+          </g>
+          <g class="fchip fc4">
+            <rect x="348" y="316" width="104" height="32" rx="16" fill="white" stroke="#e0ede9" stroke-width="1"
+              style="filter:drop-shadow(0 3px 10px rgba(24,88,70,.1))" />
+            <circle cx="366" cy="332" r="9" fill="rgba(16,185,129,.1)" />
+            <text x="364" y="336" text-anchor="middle" font-size="11">&#x1F4E1;</text>
+            <text x="380" y="328" font-family="Outfit,sans-serif" font-size="7.5" font-weight="600"
+              fill="#185846">Biofeed</text>
+            <text x="380" y="339" font-family="Outfit,sans-serif" font-size="6.5" fill="#94a3b8">Accel &#xB7;
+              Gyro</text>
+          </g>
+
+          <!-- Connector dashed lines — GemCut style -->
+          <line class="svgline" x1="130" y1="172" x2="110" y2="149" stroke="#c5ddd6" stroke-width="1"
+            stroke-dasharray="4 3" />
+          <line class="svgline" x1="290" y1="154" x2="350" y2="124" stroke="#c5ddd6" stroke-width="1"
+            stroke-dasharray="4 3" />
+          <line class="svgline" x1="130" y1="332" x2="114" y2="332" stroke="#c5ddd6" stroke-width="1"
+            stroke-dasharray="4 3" />
+          <line class="svgline" x1="290" y1="332" x2="348" y2="332" stroke="#c5ddd6" stroke-width="1"
+            stroke-dasharray="4 3" />
+
+          <!-- Sparkle stars — GemCut style -->
+          <text class="sp" x="88" y="100" font-size="13" fill="#d4a373" opacity=".7"
+            style="animation-delay:0s">&#x2736;</text>
+          <text class="sp" x="368" y="84" font-size="9" fill="#185846" opacity=".5"
+            style="animation-delay:.6s">&#x2736;</text>
+          <text class="sp" x="68" y="418" font-size="9" fill="#247a62" opacity=".5"
+            style="animation-delay:1.2s">&#x2736;</text>
+          <text class="sp" x="384" y="428" font-size="12" fill="#d4a373" opacity=".6"
+            style="animation-delay:.3s">&#x2736;</text>
+          <text class="sp" x="106" y="268" font-size="7" fill="#185846" opacity=".4"
+            style="animation-delay:1.8s">&#x2736;</text>
+
+          <text x="230" y="498" text-anchor="middle" font-family="Outfit,sans-serif" font-size="8" fill="#94a3b8"
+            letter-spacing="1">Flutter &#xB7; FastAPI &#xB7; Firebase &#xB7; React Admin &#xB7; AWS</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Domain Section -->
+  <section id="domain" class="section-padding bg-alt">
+    <div class="container">
+      <h2 class="section-title reveal">Research <span class="highlight--italic">Foundation</span></h2>
+      <p class="domain-lead reveal">Grounded in multimodal AI, Sri Lankan cultural linguistics, and psychiatric
+        science &#x2014; addressing the real gap in passive, continuous, culturally adapted mental health
+        monitoring.</p>
+
+      <div class="domain-two-col">
+        <!-- LEFT: stacked cards + tech box -->
+        <div>
+          <div class="domain-cards-stack">
+            <div class="domain-card reveal">
+              <div class="domain-card-label">Literature Survey</div>
+              <div class="domain-card-title">State of the Art</div>
+              <p>Global AI mental health tools exist &#x2014; but are built on English and Western
+                frameworks. Existing systems rely on subjective survey-based approaches, failing to
+                passively capture real-time emotional states through behavioral signals in regional
+                languages like Sinhala or Tamil.</p>
+            </div>
+            <div class="domain-card reveal">
+              <div class="domain-card-label">Research Gap</div>
+              <div class="domain-card-title">What&#x2019;s Missing</div>
+              <p>No system integrates passive, continuous, multilingual (Sinhala &#xB7; Tamil &#xB7;
+                English) monitoring combining voice biomarkers, keystroke dynamics, physiological
+                sensors, and social media analysis into a single AI pipeline adapted to Sri Lankan
+                cultural norms.</p>
+            </div>
+            <div class="domain-card reveal">
+              <div class="domain-card-label">Research Problem</div>
+              <div class="domain-card-title">Core Challenge</div>
+              <p>Stigma, acute clinician shortages, and the absence of culturally adapted digital tools
+                prevent timely support. The NIMH 1926 helpline faces high call volumes, misuse, and an
+                inability to identify high-risk individuals in real time &#x2014; demanding an
+                intelligent multimodal triage system.</p>
+            </div>
+            <div class="domain-card reveal">
+              <div class="domain-card-label">Methodology</div>
+              <div class="domain-card-title">Our Approach</div>
+              <p>Decentralised AI pipelines &#x2014; a Gradient Boosting keystroke classifier, SVM
+                vocal SER, intent-based PHQ-9 chatbot, and accelerometer/gyroscope biofeedback
+                &#x2014; fused through a FastAPI gateway into Firebase, Flutter, and a React admin
+                dashboard producing real-time &#x201C;Digital Twin&#x201D; patient profiles.</p>
+            </div>
+          </div>
+
+          <div class="domain-tech-box reveal">
+            <div class="domain-tech-label">Technologies Used</div>
+            <div class="domain-tech-tags">
+              <span class="domain-tech-tag">Flutter</span>
+              <span class="domain-tech-tag">FastAPI &#xB7; Uvicorn</span>
+              <span class="domain-tech-tag">Firebase</span>
+              <span class="domain-tech-tag">React &#xB7; MUI</span>
+              <span class="domain-tech-tag">PyTorch &#xB7; Librosa</span>
+              <span class="domain-tech-tag">Scikit-learn</span>
+              <span class="domain-tech-tag">Gradient Boosting</span>
+              <span class="domain-tech-tag">Random Forest</span>
+              <span class="domain-tech-tag">SVM &#xB7; SER</span>
+              <span class="domain-tech-tag">Sinhala NLP</span>
+              <span class="domain-tech-tag">PHQ-9</span>
+              <span class="domain-tech-tag">MongoDB</span>
+              <span class="domain-tech-tag">Provider (Flutter)</span>
+              <span class="domain-tech-tag">AWS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: six objectives -->
+        <div class="domain-obj-col">
+          <p class="domain-obj-eyebrow reveal">Research Objectives</p>
+          <h3 class="domain-obj-heading reveal">Six Key <span class="highlight--italic">Goals</span></h3>
+          <ul class="domain-obj-list">
+            <li class="domain-obj-item reveal">
+              <span class="domain-obj-num">I</span>
+              <span class="domain-obj-text">Develop a multilingual PHQ-9 conversational agent with
+                intent-based dynamic therapy flows, fully localised for Sinhala, Tamil, and English
+                semantics.</span>
+            </li>
+            <li class="domain-obj-item reveal">
+              <span class="domain-obj-num">II</span>
+              <span class="domain-obj-text">Build an acoustic vocal biomarker pipeline extracting pitch,
+                frequency, and RMS energy through PyTorch/Librosa and classifying depressive tones
+                via SVM during simulated phone calls.</span>
+            </li>
+            <li class="domain-obj-item reveal">
+              <span class="domain-obj-num">III</span>
+              <span class="domain-obj-text">Formulate a Gradient Boosting Classifier translating passive
+                keystroke behavior &#x2014; typing speed, deletion rates, inter-key pause durations
+                &#x2014; into a validated depression severity metric.</span>
+            </li>
+            <li class="domain-obj-item reveal">
+              <span class="domain-obj-num">IV</span>
+              <span class="domain-obj-text">Harness smartphone accelerometer and gyroscope telemetry to
+                detect lethargy and physical agitation patterns physiologically correlated with
+                depressive states.</span>
+            </li>
+            <li class="domain-obj-item reveal">
+              <span class="domain-obj-num">V</span>
+              <span class="domain-obj-text">Integrate an NLP framework performing temporal analysis on
+                X/Twitter streams to identify depressive vernacular, negative semantic patterns, and
+                social withdrawal in Sinhala and mixed-language content.</span>
+            </li>
+            <li class="domain-obj-item reveal">
+              <span class="domain-obj-num">VI</span>
+              <span class="domain-obj-text">Consolidate all ML inferences into a React/Material-UI admin
+                panel displaying &#x201C;Digital Twin&#x201D; patient profiles with real-time risk
+                histories and crisis escalation alerts.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modules Section -->
+  <section id="modules" class="modules-dark-section">
+    <div class="container">
+      <div class="modules-dark-header reveal">
+        <h2 class="section-title">Six Integrated <span class="highlight--italic">Components</span></h2>
+        <p class="modules-dark-lead">Each module feeds the next &mdash; from passive data capture to clinical
+          intervention &mdash; converging through a centralised FastAPI gateway into a unified depression
+          risk engine.</p>
+      </div>
+      <div class="modules-dark-grid">
+
+        <div class="mod-dark mod-dark-1 reveal">
+          <div class="mod-dark-num">01</div>
+          <div class="mod-dark-icon-wrap">
+            <i class="fa-solid fa-comments"></i>
+          </div>
+          <h3 class="mod-dark-title">Multilingual Chatbot &amp; PHQ-9</h3>
+          <p class="mod-dark-body">An intelligent conversational agent administering standardised PHQ-9
+            diagnostic questionnaires with intent-based dynamic therapy flows, fully localised for
+            Sinhala, Tamil, and English &mdash; verified across all logical tree sequences without
+            critical failures.</p>
+          <span class="mod-dark-badge">PHQ-9 &middot; Intent NLP &middot; 3 Languages</span>
+        </div>
+
+        <div class="mod-dark mod-dark-2 reveal">
+          <div class="mod-dark-num">02</div>
+          <div class="mod-dark-icon-wrap">
+            <i class="fa-solid fa-microphone-lines"></i>
+          </div>
+          <h3 class="mod-dark-title">Acoustic &amp; Voice Modeling</h3>
+          <p class="mod-dark-body">PyTorch and Librosa pipelines extract vocal biomarkers &mdash; pitch,
+            frequency, and RMS energy &mdash; processed through an SVM classifier to detect depressive
+            tones during calls. Includes a Fake Call Detection Model to prevent system misuse.</p>
+          <span class="mod-dark-badge">SVM &middot; SER &middot; Fake-Call Detection</span>
+        </div>
+
+        <div class="mod-dark mod-dark-3 reveal">
+          <div class="mod-dark-num">03</div>
+          <div class="mod-dark-icon-wrap">
+            <i class="fa-solid fa-keyboard"></i>
+          </div>
+          <h3 class="mod-dark-title">Keystroke Dynamic Analysis</h3>
+          <p class="mod-dark-body">A Gradient Boosting Classifier passively evaluates psychomotor
+            retardation by analysing keystroke behavior &mdash; typing speed, deletion rates, and
+            inter-key pause durations &mdash; translating deviations into measurable depression
+            severity metrics without interrupting the user.</p>
+          <span class="mod-dark-badge">Gradient Boosting &middot; Behavioral Biometrics</span>
+        </div>
+
+        <div class="mod-dark mod-dark-4 reveal">
+          <div class="mod-dark-num">04</div>
+          <div class="mod-dark-icon-wrap">
+            <i class="fa-solid fa-satellite-dish"></i>
+          </div>
+          <h3 class="mod-dark-title">Physiological Biofeedback</h3>
+          <p class="mod-dark-body">Smartphone accelerometer and gyroscope telemetry detect distinct
+            physiological anomalies &mdash; severe lethargy and physical agitation &mdash; correlated
+            with depressive states, providing an objective physiological signal entirely independent of
+            user self-report.</p>
+          <span class="mod-dark-badge">Accelerometer &middot; Gyroscope &middot; Edge ML</span>
+        </div>
+
+        <div class="mod-dark mod-dark-5 reveal">
+          <div class="mod-dark-num">05</div>
+          <div class="mod-dark-icon-wrap">
+            <i class="fa-brands fa-x-twitter"></i>
+          </div>
+          <h3 class="mod-dark-title">Social Media Text Mining</h3>
+          <p class="mod-dark-body">An NLP framework performs temporal analysis on X/Twitter post streams,
+            detecting depressive vernacular, negative semantic patterns, reduced posting frequency, and
+            social withdrawal indicators in Sinhala and mixed-language content.</p>
+          <span class="mod-dark-badge">Twitter NLP &middot; Temporal Analysis</span>
+        </div>
+
+        <div class="mod-dark mod-dark-6 reveal">
+          <div class="mod-dark-num">06</div>
+          <div class="mod-dark-icon-wrap">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3 class="mod-dark-title">Clinical Admin Dashboard</h3>
+          <p class="mod-dark-body">A React/Material-UI panel consolidates all ML inferences into a
+            “Digital Twin” patient profile &mdash; enabling administrators to visualise
+            risk histories, manage doctor appointments, trigger emergency alerts, and oversee fake-user
+            detection in real time.</p>
+          <span class="mod-dark-badge">React &middot; Digital Twin &middot; Crisis Alerts</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Milestones Section -->
+  <section id="milestones" class="section-padding ">
+    <div class="container">
+
+      <h2 class="section-title reveal">Project <span class="highlight--italic">Timeline</span></h2>
+      <p class="contact-description reveal" style="color: var(--text-muted); max-width: 600px;">Five assessment
+        checkpoints tracking the research from initial proposal through to final viva. Download the reports
+        below.</p>
+
+      <div class="premium-timeline reveal">
+
+        <!-- Item 1 -->
+        <div class="ptl-item">
+          <div class="ptl-dot completed"></div>
+          <div class="ptl-content">
+            <div class="ptl-header">
+              <h3>Project Proposal</h3>
+              <span class="ptl-badge completed">COMPLETE</span>
+            </div>
+            <div class="ptl-subtitle">Assessment 01</div>
+            <p>Concept definition, literature survey, problem statement, research objectives, and proposed
+              methodology submitted and approved by the SLIIT research panel.</p>
+            <a href="https://drive.google.com/drive/folders/1x4VAVi8DgA5fUxnGzM-19ESccvzXEEl5s" target="_blank"
+              class="ptl-download"><i class="fa-solid fa-external-link-alt"></i>
+              View Presentation</a>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="ptl-item">
+          <div class="ptl-dot completed"></div>
+          <div class="ptl-content">
+            <div class="ptl-header">
+              <h3>Progress Presentation I</h3>
+              <span class="ptl-badge completed">COMPLETE</span>
+            </div>
+            <div class="ptl-subtitle">Assessment 02</div>
+            <p>Demonstrated early system architecture, dataset collection protocols, initial model training,
+              and integration of NLP and speech processing components.</p>
+            <div style="display: flex; gap: 20px;">
+
+              <a href="https://drive.google.com/drive/folders/10xibVZ4z4_D6_-UKvGixKviXRJfOtVe3" target="_blank"
+                class="ptl-download"><i class="fa-solid fa-external-link-alt"></i> View
+                Presentation</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="ptl-item">
+          <div class="ptl-dot completed"></div>
+          <div class="ptl-content">
+            <div class="ptl-header">
+              <h3>Progress Presentation II</h3>
+              <span class="ptl-badge completed">COMPLETE</span>
+            </div>
+            <div class="ptl-subtitle">Assessment 03</div>
+            <p>Full pipeline integration: high accuracy in depression detection through voice and keystroke
+              data, and robust generative AI responses evaluated.</p>
+            <div style="display: flex; gap: 20px;">
+
+              <a href="https://drive.google.com/drive/folders/15VX8YO_T4sXukP5uIOEXm8lujInskwHD" target="_blank"
+                class="ptl-download"><i class="fa-solid fa-external-link-alt"></i> View
+                Presentation</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="ptl-item">
+          <div class="ptl-dot in-progress"></div>
+          <div class="ptl-content">
+            <div class="ptl-header">
+              <h3>Final Assessment</h3>
+              <span class="ptl-badge in-progress">IN PROGRESS</span>
+            </div>
+            <div class="ptl-subtitle">Assessment 04</div>
+            <p>Complete system demonstration with all four modules integrated. Final IEEE-format research
+              paper submission covering results across all demographic tests.</p>
+            <a href="#" class="ptl-download disabled" onclick="return false;"><i class="fa-solid fa-lock"></i> Pending
+              Report</a>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="ptl-item">
+          <div class="ptl-dot upcoming"></div>
+          <div class="ptl-content">
+            <div class="ptl-header">
+              <h3>Viva Viva</h3>
+              <span class="ptl-badge upcoming">UPCOMING</span>
+            </div>
+            <div class="ptl-subtitle">Assessment 05</div>
+            <p>Oral examination assessing individual research contributions, technical depth, and future
+              research directions before the SLIIT examination panel.</p>
+            <a href="#" class="ptl-download disabled" onclick="return false;"><i class="fa-solid fa-lock"></i> Pending
+              Report</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Documents Section -->
+  <section id="documents" class="section-padding" style="background-color: var(--white);">
+    <div class="container">
+
+      <h2 class="section-title reveal">Research <span class="highlight--italic">Documents</span></h2>
+      <p class="contact-description reveal" style="color: var(--text-muted); max-width: 600px;">All project
+        deliverables, research papers, and supporting documentation produced throughout the research.</p>
+
+      <div class="modern-doc-grid">
+        <!-- Doc 1: Check List documents -->
+        <a href="https://drive.google.com/drive/folders/1IuGpq9bh-FPjBYJ8AI2K49TjuF-xYPP4" target="_blank"
+          class="doc-item reveal">
+          <div class="doc-meta">
+            <span>DRIVE</span> &middot; CHECKLIST
+          </div>
+          <h3 class="doc-title">Check List documents</h3>
+          <p class="doc-desc">Assessment checklists and evaluation criteria for each milestone as per SLIIT
+            research guidelines.</p>
+          <div class="doc-action">
+            <i class="fa-solid fa-external-link-alt"></i> View Document
+          </div>
+        </a>
+
+        <!-- Doc 2: Ethical Clearance -->
+        <a href="https://drive.google.com/drive/folders/1NEHWuDEmWo5KpTnglX5PUieShYexnH3g" target="_blank"
+          class="doc-item reveal">
+          <div class="doc-meta">
+            <span>DRIVE</span> &middot; ETHICS
+          </div>
+          <h3 class="doc-title">Ethical Clearance</h3>
+          <p class="doc-desc">Official ethical clearance and data collection approval from relevant health authorities
+            and SLIIT.</p>
+          <div class="doc-action">
+            <i class="fa-solid fa-external-link-alt"></i> View Document
+          </div>
+        </a>
+
+        <!-- Doc 3: Final Document -->
+        <a href="https://drive.google.com/drive/folders/1TA-d9ZQMTA-IXTiKZG711161Ey45VtJz" target="_blank"
+          class="doc-item reveal">
+          <div class="doc-meta">
+            <span>DRIVE</span> &middot; FINAL
+          </div>
+          <h3 class="doc-title">Final Document</h3>
+          <p class="doc-desc">Comprehensive final research documentation covering results, discussion, and system
+            architecture.</p>
+          <div class="doc-action">
+            <i class="fa-solid fa-external-link-alt"></i> View Document
+          </div>
+        </a>
+
+        <!-- Doc 4: Proposal Document -->
+        <a href="https://drive.google.com/drive/folders/1gKV_GMAg67rlA9WOlemLakYNYkG4E3lf" target="_blank"
+          class="doc-item reveal">
+          <div class="doc-meta">
+            <span>DRIVE</span> &middot; PROPOSAL
+          </div>
+          <h3 class="doc-title">Proposal Document</h3>
+          <p class="doc-desc">Detailed research proposal outlining the problem statement, literature review, and
+            methodology.</p>
+          <div class="doc-action">
+            <i class="fa-solid fa-external-link-alt"></i> View Document
+          </div>
+        </a>
+
+        <!-- Doc 5: Taf Document -->
+        <a href="https://drive.google.com/drive/folders/1O7qXc_pqKcDguOmaa4ORyYux6nmeF37o" target="_blank"
+          class="doc-item reveal">
+          <div class="doc-meta">
+            <span>DRIVE</span> &middot; TAF
+          </div>
+          <h3 class="doc-title">Taf Document</h3>
+          <p class="doc-desc">Technical Assessment Framework (TAF) documentation and supporting project files.</p>
+          <div class="doc-action">
+            <i class="fa-solid fa-external-link-alt"></i> View Document
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slides Section -->
+  <section id="slides" class="section-padding bg-alt">
+    <div class="container">
+
+      <h2 class="section-title reveal">Presentation <span class="highlight--italic">Slides</span></h2>
+      <p class="contact-description reveal" style="color: var(--text-muted); max-width: 600px;">Slide decks from
+        each assessment presentation, with the final presentation to be added. Click to download.</p>
+
+      <div class="modern-slides-grid">
+        <!-- Card 1 -->
+        <a href="https://drive.google.com/drive/folders/1x4VAVi8DgA5fUxnGzM-19ESccvzXEEl5" target="_blank"
+          class="slide-card reveal">
+          <div class="slide-card-icon">
+            <i class="fa-solid fa-file-powerpoint"></i>
+          </div>
+          <div class="slide-card-content">
+            <h3>Proposal Presentation</h3>
+            <p>Assessment 01 &middot; Initial Submission</p>
+          </div>
+          <div class="slide-card-action">
+            <i class="fa-solid fa-external-link-alt"></i>
+          </div>
+        </a>
+
+        <!-- Card 2 -->
+        <a href="https://drive.google.com/drive/folders/10xibVZ4z4_D6_-UKvGixKviXRJfOtVe3" target="_blank"
+          class="slide-card reveal">
+          <div class="slide-card-icon">
+            <i class="fa-solid fa-chart-column"></i>
+          </div>
+          <div class="slide-card-content">
+            <h3>Progress Presentation I</h3>
+            <p>Assessment 02 &middot; Mid-Term</p>
+          </div>
+          <div class="slide-card-action">
+            <i class="fa-solid fa-external-link-alt"></i>
+          </div>
+        </a>
+
+        <!-- Card 3 -->
+        <a href="https://drive.google.com/drive/folders/15VX8YO_T4sXukP5uIOEXm8lujInskwHD" target="_blank"
+          class="slide-card reveal">
+          <div class="slide-card-icon">
+            <i class="fa-solid fa-chart-pie"></i>
+          </div>
+          <div class="slide-card-content">
+            <h3>Progress Presentation II</h3>
+            <p>Assessment 03 &middot; Pipeline Results</p>
+          </div>
+          <div class="slide-card-action">
+            <i class="fa-solid fa-external-link-alt"></i>
+          </div>
+        </a>
+
+        <!-- Card 4 -->
+        <a href="#" class="slide-card disabled reveal" onclick="return false;">
+          <div class="slide-card-icon">
+            <i class="fa-regular fa-clock"></i>
+          </div>
+          <div class="slide-card-content">
+            <h3>Final Presentation</h3>
+            <p>Assessment 04 &middot; Coming Soon</p>
+          </div>
+          <div class="slide-card-action">
+            <i class="fa-solid fa-lock"></i>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section (Formerly Team) -->
+  <section id="about" class="section-padding" style="background-color: var(--white);">
+    <div class="container">
+
+      <h2 class="section-title reveal">Meet the <span class="highlight--italic">Team</span></h2>
+      <p class="contact-description reveal" style="color: var(--text-muted); max-width: 700px; margin-bottom: 50px;">
+        Final year students from the
+        Department of Information Technology, Sri Lanka Institute of Information Technology (SLIIT), Malabe.</p>
+
+      <div class="team-row reveal">
+        <div class="supervisor-group">
+          <!-- Supervisor 1 -->
+          <div class="premium-team-card">
+            <div class="member-circle">
+              <img src="images/Junius Anjana.png" alt="Supervisor" style="width: 100%; height: 100%; ">
+            </div>
+            <div class="team-info">
+              <h3>Dr. Junius Anjana</h3>
+              <span class="team-role main-role">Supervisor</span>
+              <span class="team-role">Senior Lecturer</span>
+              <p class="team-dept">Department of Information Technology &middot; SLIIT</p>
+              <a href="mailto:junius.a@sliit.lk" class="team-email"><i class="fa-solid fa-envelope"></i>
+                junius.a@sliit.lk</a>
+            </div>
+          </div>
+
+          <!-- Co-Supervisor -->
+          <div class="premium-team-card">
+            <div class="member-circle">
+              <img src="images/Poorna Panduwawala.png" alt="Co-Supervisor" style="width: 100%; height: 100%; ">
+            </div>
+            <div class="team-info">
+              <h3>Ms. Poorna Panduwawala</h3>
+              <span class="team-role main-role">Co-Supervisor</span>
+              <span class="team-role">Assistant Lecturer</span>
+              <p class="team-dept">Department of Information Technology &middot; SLIIT</p>
+              <a href="mailto:poorna.p@sliit.lk" class="team-email"><i class="fa-solid fa-envelope"></i>
+                poorna.p@sliit.lk</a>
+            </div>
+          </div>
+
+          <!-- External Supervisor -->
+          <div class="premium-team-card">
+            <div class="member-circle">
+              <img src="images/Bhanuka.jpg" alt="External Supervisor" style="width: 100%; height: 100%; ">
+            </div>
+            <div class="team-info">
+              <h3>Mr. Bhanuka Edirisinghe</h3>
+              <span class="team-role main-role">External Supervisor</span>
+              <span class="team-role">Instructor</span>
+              <p class="team-dept">Department of Information Technology &middot; SLIIT</p>
+              <a href="mailto:bhanuka.e@sliit.lk" class="team-email"><i class="fa-solid fa-envelope"></i>
+                bhanuka.e@sliit.lk</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-list">
+          <!-- Member 1 -->
+          <div class="premium-team-card member-card">
+            <div class="member-circle"><img src="images/Pasindu Sadeepa.jpeg" alt="Member 1"
+                style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div class="team-info">
+              <h4>Rathnayaka P.S.N</h4>
+              <span class="team-role">IT22025494</span>
+              <a href="mailto:IT22025494@my.sliit.lk" class="team-email"><i class="fa-solid fa-envelope"></i>
+                IT22025494@my.sliit.lk</a>
+            </div>
+          </div>
+
+          <!-- Member 2 -->
+          <div class="premium-team-card member-card">
+            <div class="member-circle"><img src="images/Shashi .jpeg" alt="Member 2"
+                style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div class="team-info">
+              <h4>Sewwandi M.P.S.S.</h4>
+              <span class="team-role">IT22304810</span>
+              <a href="mailto:it22304810@my.sliit.lk" class="team-email"><i class="fa-solid fa-envelope"></i>
+                it22304810@my.sliit.lk</a>
+            </div>
+          </div>
+
+          <!-- Member 3 -->
+          <div class="premium-team-card member-card">
+            <div class="member-circle"><img src="images/JayniSrimali(Profile).png" alt="Member 3"
+                style="width: 100%; height: 100%; "></div>
+            <div class="team-info">
+              <h4>Srimali K H J</h4>
+              <span class="team-role">IT22169808</span>
+              <a href="mailto:it22169808@my.sliit.lk" class="team-email"><i class="fa-solid fa-envelope"></i>
+                it22169808@my.sliit.lk</a>
+            </div>
+          </div>
+
+          <!-- Member 4 -->
+          <div class="premium-team-card member-card">
+            <div class="member-circle"><img src="images/Amasha.jpeg" alt="Member 4"
+                style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div class="team-info">
+              <h4>Wijesinghe K.A.A.N</h4>
+              <span class="team-role">IT22349156</span>
+              <a href="mailto:it22349156@my.sliit.lk" class="team-email"><i class="fa-solid fa-envelope"></i>
+                it22349156@my.sliit.lk</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Publication -->
+        <div class="featured-publication reveal">
+          <div class="pub-tag">Latest Research Publication</div>
+          <h3 class="pub-title">"AI Powered Depression Monitoring System for Sinhala and Tamil Users"</h3>
+          <div class="pub-authors">
+            S. Sashini, P. Rathnayaka, J. Srimali, A. Wijesinghe, A. J. Vidanaralage, and P. Panduwawala
+          </div>
+          <div class="pub-meta">
+            <span class="pub-conference"><i class="fa-solid fa-award"></i> IEEE CICN 2026</span>
+            <span class="pub-location"><i class="fa-solid fa-location-dot"></i> Malabe, Sri Lanka</span>
+          </div>
+          <div class="pub-citation">
+            Published in Proceedings of the International Conference on Communication and Information
+            Computing (CICN) 2026
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="section-padding contact-section">
+    <div class="container contact-split">
+      <div class="contact-info reveal">
+
+        <h2 class="section-title">Get in <span class="highlight--italic">Touch</span></h2>
+        <p class="contact-description">We welcome collaborations, feedback, and questions about this research.
+          Reach us via the form or through the contact details below.</p>
+
+        <div class="contact-details-list">
+          <div class="contact-detail-item">
+            <span class="detail-label">INSTITUTION</span>
+            <span class="detail-value">SLIIT, Malabe, Sri Lanka</span>
+          </div>
+          <div class="contact-detail-item">
+            <span class="detail-label">DEPARTMENT</span>
+            <span class="detail-value">Faculty of Computing</span>
+          </div>
+          <div class="contact-detail-item">
+            <span class="detail-label">PROJECT ID</span>
+            <span class="detail-value">RP-25J-261</span>
+          </div>
+          <div class="contact-detail-item">
+            <span class="detail-label">RESEARCH</span>
+            <span class="detail-value">Sahana Research Project</span>
+          </div>
+          <div class="contact-detail-item">
+            <span class="detail-label">Supervisor</span>
+            <span class="detail-value">junius.a@sliit.lk</span>
+          </div>
+          <div class="contact-detail-item">
+            <span class="detail-label">PORTAL</span>
+            <span class="detail-value">cdap.sliit.lk</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form reveal">
+        <form id="contact-form" class="dark-form">
+          <div class="form-group">
+            <label>YOUR NAME</label>
+            <input type="text" placeholder="Full name" required>
+          </div>
+          <div class="form-group">
+            <label>EMAIL</label>
+            <input type="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label>SUBJECT</label>
+            <input type="text" placeholder="Research inquiry, collaboration..." required>
+          </div>
+          <div class="form-group">
+            <label>MESSAGE</label>
+            <textarea rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn-send">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom-new">
+      <div class="footer-left">
+        <img src="images/logo.png" alt="Sahana Logo"
+          style="height: 15px; width: auto; margin-right: 8px; vertical-align: middle;"> Sahana: Smart Sinhala
+        App for Depression Monitoring &middot; SLIIT 2026
+      </div>
+      <div class="footer-right">
+        &copy; 2026 Sahana Research Project &middot; RP-25J-261
+      </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
